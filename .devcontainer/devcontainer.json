@@ -1,0 +1,11 @@
+{
+  "name": "react-vite",
+  "image": "oven/bun:1",
+  "forwardPorts": [5173],
+  "postCreateCommand": "bun install",
+  "customizations": {
+    "vscode": {
+      "extensions": ["esbenp.prettier-vscode"]
+    }
+  }
+}
